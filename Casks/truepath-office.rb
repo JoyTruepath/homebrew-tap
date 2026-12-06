@@ -1,6 +1,6 @@
 cask "truepath-office" do
-  version "1.0.28"
-  sha256 "89bdc931544f6cf230900ba1669499390e4c83e4a69ed570771226e9aaf7cf28"
+  version "1.0.29"
+  sha256 "d4da67b35ddac5060984853153fcdd1d32b05f0b3571ad34f9be12d09040e968"
 
   url "https://github.com/JoyTruepath/truepath-office-releases/releases/download/v#{version}/TruePath-Office-#{version}.dmg",
       verified: "github.com/JoyTruepath/truepath-office-releases/"
